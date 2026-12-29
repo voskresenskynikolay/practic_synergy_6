@@ -1,0 +1,27 @@
+{
+  "gpu": "Tesla T4",
+  "model": "blanchefort/rubert-base-cased-sentiment",
+  "torch": "2.14.1+cu130",
+  "baseline": {
+    "batch": 1.0,
+    "seconds": 9.170242274999993,
+    "reviews_per_second": 109.04837298859705,
+    "peak_mib": 687.4775390625,
+    "accuracy": 0.622,
+    "agreement": 1.0,
+    "errors": 0.0,
+    "time_std": 0.255971182701016
+  },
+  "optimized": {
+    "batch": 16.0,
+    "seconds": 1.2477976549999994,
+    "reviews_per_second": 801.4119885487366,
+    "peak_mib": 696.673828125,
+    "accuracy": 0.622,
+    "agreement": 1.0,
+    "errors": 0.0,
+    "time_std": 0.0021622087253550673
+  },
+  "speedup": 7.349142097081435,
+  "time_reduction_percent": 86.39296959032633
+}
